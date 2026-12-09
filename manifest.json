@@ -1,0 +1,10 @@
+{
+  "name": "MED-MENA Command",
+  "short_name": "MED-MENA",
+  "description": "Grand strategy geopolitico nel Mediterraneo e MENA (v0.8.5b)",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#06090f",
+  "theme_color": "#06090f",
+  "orientation": "any"
+}
